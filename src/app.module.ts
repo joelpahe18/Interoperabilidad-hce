@@ -5,12 +5,14 @@ import { APP_GUARD } from '@nestjs/core';
 import appConfig from './config/app.config';
 import databaseConfig from './config/database.config';
 import jwtConfig from './config/jwt.config';
+import minsaludConfig from './config/minsalud.config';
 import { validate } from './config/env.validation';
 import { DatabaseModule } from './database/database.module';
 import { LoggerModule } from './logger/logger.module';
 import { HealthModule } from './health/health.module';
 import { AuthModule } from './modules/auth/auth.module';
 import { UsersModule } from './modules/users/users.module';
+import { RdaModule } from './modules/rda/rda.module';
 import { JwtAuthGuard } from './common/guards/jwt-auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
 
@@ -20,7 +22,7 @@ import { RolesGuard } from './common/guards/roles.guard';
       isGlobal: true,
       validate,
       envFilePath: '.env',
-      load: [appConfig, databaseConfig, jwtConfig],
+      load: [appConfig, databaseConfig, jwtConfig, minsaludConfig],
     }),
     ThrottlerModule.forRoot([
       {
@@ -33,6 +35,7 @@ import { RolesGuard } from './common/guards/roles.guard';
     HealthModule,
     AuthModule,
     UsersModule,
+    RdaModule,
   ],
   providers: [
     {

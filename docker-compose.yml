@@ -1,0 +1,15 @@
+services:
+  ihce-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ihce-api
+    restart: unless-stopped
+    # En Linux, network_mode: host permite al contenedor acceder a servicios locales
+    # en localhost (como MySQL en el puerto 3306 o 2080) y vincular directamente el puerto 3003
+    network_mode: host
+    env_file:
+      - .env
+    volumes:
+      # Persistencia de logs en el host
+      - ./logs:/app/logs

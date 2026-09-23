@@ -17,7 +17,7 @@ export class AllExceptionsFilter implements ExceptionFilter {
     const response = ctx.getResponse<Response>();
     const request = ctx.getRequest<Request>();
 
-    let status: number;
+    let status: HttpStatus;
     let message: string;
     let details: unknown = null;
 
@@ -48,16 +48,19 @@ export class AllExceptionsFilter implements ExceptionFilter {
     }
 
     const isProduction = process.env.NODE_ENV === 'production';
+    const detailsStr = details ? ` - Details: ${JSON.stringify(details)}` : '';
 
     this.logger.error(
-      `${request.method} ${request.url} - ${status} - ${message}`,
+      `${request.method} ${request.url} - ${status} - ${message}${detailsStr}`,
       exception instanceof Error ? exception.stack : undefined,
     );
 
     response.status(status).json({
       statusCode: status,
       message,
-      ...(details && !isProduction ? { details } : {}),
+      ...(details && (!isProduction || status === HttpStatus.BAD_REQUEST)
+        ? { details }
+        : {}),
       timestamp: new Date().toISOString(),
       path: request.url,
     });

@@ -1,0 +1,429 @@
+{
+  "type": "document",
+  "entry": [
+    {
+      "resource": {
+        "id": "2d186eac-2c87-48df-a8f5-fc3ad9b454c7",
+        "date": "2026-08-23T05:12:07-05:00",
+        "meta": {
+          "profile": [
+            "https://fhir.minsalud.gov.co/rda/StructureDefinition/CompositionPatientStatementRDA"
+          ]
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "102089-0",
+              "system": "http://loinc.org",
+              "display": "FHIR resource patient medical record"
+            }
+          ]
+        },
+        "event": [
+          {
+            "code": [
+              {
+                "coding": [
+                  {
+                    "code": "01",
+                    "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianTechModality",
+                    "display": "Intramural"
+                  }
+                ]
+              },
+              {
+                "coding": [
+                  {
+                    "code": "01",
+                    "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/GrupoServicios",
+                    "display": "Consulta externa"
+                  }
+                ]
+              }
+            ],
+            "period": {
+              "end": "2026-04-21T13:10:00-05:00",
+              "start": "2026-04-21T12:10:00-05:00"
+            }
+          }
+        ],
+        "title": "Resumen Digital de Atención en Salud - RDA de antecedentes manifestados por el paciente",
+        "author": [
+          {
+            "reference": "#CC-1039886149"
+          }
+        ],
+        "status": "final",
+        "section": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "11450-4",
+                  "system": "http://loinc.org",
+                  "display": "Problem list - Reported"
+                }
+              ]
+            },
+            "text": {
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No existen elementos conocidos para esta lista y/o el paciente no declara información</div>",
+              "status": "empty"
+            },
+            "title": "Historial de diagnósticos de problemas de salud",
+            "emptyReason": {
+              "coding": [
+                {
+                  "code": "nilknown",
+                  "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+                  "display": "Nil Known"
+                }
+              ]
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "48765-2",
+                  "system": "http://loinc.org",
+                  "display": "Allergies and adverse reactions Document"
+                }
+              ]
+            },
+            "text": {
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No existen elementos conocidos para esta lista y/o el paciente no declara información</div>",
+              "status": "empty"
+            },
+            "title": "Historial de alergias, intolerancias y reacciones adversas",
+            "emptyReason": {
+              "coding": [
+                {
+                  "code": "nilknown",
+                  "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+                  "display": "Nil Known"
+                }
+              ]
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "10160-0",
+                  "system": "http://loinc.org",
+                  "display": "History of Medication use Narrative"
+                }
+              ]
+            },
+            "text": {
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No existen elementos conocidos para esta lista y/o el paciente no declara información</div>",
+              "status": "empty"
+            },
+            "title": "Historial de medicamentos",
+            "emptyReason": {
+              "coding": [
+                {
+                  "code": "nilknown",
+                  "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+                  "display": "Nil Known"
+                }
+              ]
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "10157-6",
+                  "system": "http://loinc.org",
+                  "display": "History of family member diseases Narrative"
+                }
+              ]
+            },
+            "text": {
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No existen elementos conocidos para esta lista y/o el paciente no declara información</div>",
+              "status": "empty"
+            },
+            "title": "Historial de antecedentes familiares",
+            "emptyReason": {
+              "coding": [
+                {
+                  "code": "nilknown",
+                  "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+                  "display": "Nil Known"
+                }
+              ]
+            }
+          }
+        ],
+        "subject": {
+          "reference": "#CC-1001367193"
+        },
+        "attester": [
+          {
+            "mode": "legal",
+            "party": {
+              "reference": "#5400103422"
+            }
+          }
+        ],
+        "custodian": {
+          "reference": "#5400103422"
+        },
+        "identifier": {
+          "use": "official",
+          "value": "2d186eac-2c87-48df-a8f5-fc3ad9b454c7",
+          "system": "https://fhir.minsalud.gov.co/rda/NamingSystem/identifier-RDA"
+        },
+        "resourceType": "Composition",
+        "confidentiality": "N"
+      }
+    },
+    {
+      "resource": {
+        "id": "CC-1001367193",
+        "meta": {
+          "profile": [
+            "https://fhir.minsalud.gov.co/rda/StructureDefinition/PatientRDA"
+          ]
+        },
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "MIGUEL"
+            ],
+            "family": "VELÁSQUEZ",
+            "_family": {
+              "extension": [
+                {
+                  "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionFathersFamilyName",
+                  "valueString": "VELÁSQUEZ"
+                },
+                {
+                  "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionMothersFamilyName",
+                  "valueString": ""
+                }
+              ]
+            }
+          }
+        ],
+        "active": true,
+        "gender": "male",
+        "_gender": {
+          "extension": [
+            {
+              "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionBiologicalGender",
+              "valueCoding": {
+                "code": "01",
+                "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianGenderGroup",
+                "display": "Hombre"
+              }
+            }
+          ]
+        },
+        "address": [
+          {
+            "id": "HomeAddress-0",
+            "use": "home",
+            "city": "MEDELLÍN",
+            "type": "physical",
+            "_city": {
+              "extension": [
+                {
+                  "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionDivipolaMunicipality",
+                  "valueCoding": {
+                    "code": "05001",
+                    "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/DIVIPOLA"
+                  }
+                }
+              ]
+            },
+            "country": "Colombia",
+            "_country": {
+              "extension": [
+                {
+                  "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionCountryCode",
+                  "valueCoding": {
+                    "code": "170",
+                    "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ISO31661"
+                  }
+                }
+              ]
+            },
+            "extension": [
+              {
+                "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionResidenceZone",
+                "valueCoding": {
+                  "code": "01",
+                  "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianResidenceZone",
+                  "display": "Urbana"
+                }
+              }
+            ]
+          }
+        ],
+        "birthDate": "2000-06-19",
+        "extension": [
+          {
+            "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientNationality",
+            "valueCoding": {
+              "code": "170",
+              "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ISO31661",
+              "display": "Colombia"
+            }
+          },
+          {
+            "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientEthnicity",
+            "valueCoding": {
+              "code": "6",
+              "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianEthnicGroup",
+              "display": "Otras etnias"
+            }
+          },
+          {
+            "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientDisability",
+            "valueCoding": {
+              "code": "08",
+              "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianDisabilityClassification",
+              "display": "Sin discapacidad"
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "id": "NationalPersonIdentifier-0",
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "code": "PN",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "display": "Person number"
+                },
+                {
+                  "code": "CC",
+                  "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianPersonIdentifier",
+                  "display": "Cédula ciudadanía"
+                }
+              ]
+            },
+            "value": "1001367193",
+            "system": "https://fhir.minsalud.gov.co/rda/NamingSystem/RNEC"
+          }
+        ],
+        "resourceType": "Patient",
+        "deceasedBoolean": false
+      }
+    },
+    {
+      "resource": {
+        "id": "CC-1039886149",
+        "meta": {
+          "profile": [
+            "https://fhir.minsalud.gov.co/rda/StructureDefinition/PractitionerRDA"
+          ]
+        },
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "JHORMAN",
+              "DUBAN"
+            ],
+            "family": "RODRIGUEZ PULGARIN",
+            "_family": {
+              "extension": [
+                {
+                  "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionFathersFamilyName",
+                  "valueString": "RODRIGUEZ"
+                },
+                {
+                  "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionMothersFamilyName",
+                  "valueString": "PULGARIN"
+                }
+              ]
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "id": "NationalPersonIdentifier-0",
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "code": "PN",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "display": "Person number"
+                },
+                {
+                  "code": "CC",
+                  "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianPersonIdentifier",
+                  "display": "Cédula ciudadanía"
+                }
+              ]
+            },
+            "value": "1039886149"
+          }
+        ],
+        "resourceType": "Practitioner"
+      }
+    },
+    {
+      "resource": {
+        "id": "5400103422",
+        "meta": {
+          "profile": [
+            "https://fhir.minsalud.gov.co/rda/StructureDefinition/CareDeliveryOrganizationRDA"
+          ]
+        },
+        "name": "Unidad De Asma Y Enfermedades Respiratorias IPS",
+        "identifier": [
+          {
+            "id": "TaxIdentifier-0",
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "code": "TAX",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "display": "Tax ID number"
+                },
+                {
+                  "code": "NIT",
+                  "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianOrganizationIdentifiers",
+                  "display": "Número de Identificación Tributaria"
+                }
+              ]
+            },
+            "value": "901679698"
+          },
+          {
+            "id": "HealthcareProviderIdentifier-0",
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "code": "PRN",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "display": "Provider number"
+                },
+                {
+                  "code": "CodigoPrestador",
+                  "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianOrganizationIdentifiers",
+                  "display": "Código de habilitación de prestador de servicios de salud"
+                }
+              ]
+            },
+            "value": "5400103422",
+            "system": "https://fhir.minsalud.gov.co/rda/NamingSystem/REPS"
+          }
+        ],
+        "resourceType": "Organization"
+      }
+    }
+  ],
+  "language": "es-CO",
+  "resourceType": "Bundle"
+}
