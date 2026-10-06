@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { RdaTrackingService } from './rda-tracking.service';
 import { RdaValidationService } from './rda-validation.service';
-import { MinsaludClientService } from './minsalud-client.service';
+import { MinsaludClientService, CredencialesEmpresa } from './minsalud-client.service';
 import { RdaLoggerService } from './rda-logger.service';
 import { RdaNotificationService } from './rda-notification.service';
 
@@ -207,10 +207,15 @@ export class RdaEnvioService {
       record.Bundle_UUID,
     );
 
+    const idEmpresa = record.Id_Empresa ? Number(record.Id_Empresa) : undefined;
+    const credenciales = (record.Payload_Enviado as { credenciales?: CredencialesEmpresa } | null)?.credenciales;
+
     try {
       const respuesta = await this.minsalud.enviarRDA(
         jsonLimpio,
         endpointFinal,
+        idEmpresa,
+        credenciales,
       );
 
       await this.tracking.registrarEnvioMinSalud(
